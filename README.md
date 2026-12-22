@@ -72,6 +72,10 @@ On Statamic frontend HTML pages with these elements the visitor's browser loads
 
 If you use a content security policy, allow the configured script origin. The addon uses Laravel Vite's CSP nonce when present. Exclude pages using per-request nonces from static HTML caching.
 
+## Test before you sell
+
+Test needs your site's address in Plandalf under **Settings → Advanced → Test domains**, and a Stripe test account. Without both, buyers get a live checkout even when the mode is Test. Look for the yellow **Test mode** strip before you pay with a test card. See [Test mode](https://plandalf.com/docs/get-started/test-mode).
+
 ## Development
 
 Run `composer test` for the standalone checks.
