@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 1.0.0 - 2026-12-22
 
 - Default the editable Button class to `button` and omit the attribute when cleared.
 - Keep the slug and button text ahead of display options. Document installation from GitHub.
