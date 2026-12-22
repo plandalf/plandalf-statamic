@@ -1,0 +1,57 @@
+title: Plandalf
+fields:
+  - handle: pd_element
+    field:
+      type: select
+      display: Element
+      default: checkout
+      options: { checkout: Buy button, embed: Inline Checkout, timer: Deadline timer }
+  - handle: pd_slug
+    field:
+      type: text
+      display: Checkout or Deadline timer slug
+      instructions: "Deadline timers need your shop's own Plandalf host."
+      validate: [required]
+  - handle: pd_label
+    field:
+      type: text
+      display: Button text
+      default: Buy now
+      if: { pd_element: checkout }
+  - handle: pd_mode
+    field:
+      type: select
+      display: Mode
+      options: { default: Site default, test: Test, live: Live }
+      default: default
+      if: { pd_element: 'not timer' }
+  - handle: pd_frame
+    field:
+      type: select
+      display: Checkout frame
+      options: { modal: Modal, slideout: Slideout, bottom: Bottom, fullscreen: Fullscreen }
+      default: modal
+      if: { pd_element: checkout }
+  - handle: pd_size
+    field:
+      type: text
+      display: Checkout size
+      if: { pd_element: checkout }
+  - handle: pd_timer
+    field:
+      type: text
+      display: Apply Deadline timer slug
+      if: { pd_element: checkout }
+  - handle: pd_timer_frame
+    field:
+      type: select
+      display: Deadline timer frame
+      options: { inline: Inline, bar: Bar, banner: Banner }
+      default: inline
+      if: { pd_element: timer }
+  - handle: pd_class
+    field:
+      type: text
+      display: Button class
+      default: button
+      if: { pd_element: checkout }

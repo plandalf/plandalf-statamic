@@ -1,0 +1,7 @@
+{{ if pd_element == "checkout" }}
+    {{ plandalf:checkout :slug="pd_slug" :label="pd_label" :mode="pd_mode:value" :frame="pd_frame:value" :size="pd_size" :timer="pd_timer" :class="pd_class" }}
+{{ elseif pd_element == "embed" }}
+    {{ plandalf:embed :slug="pd_slug" :mode="pd_mode:value" }}
+{{ elseif pd_element == "timer" }}
+    {{ plandalf:timer :slug="pd_slug" :frame="pd_timer_frame:value" }}
+{{ /if }}

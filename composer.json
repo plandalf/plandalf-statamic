@@ -1,0 +1,12 @@
+{
+    "name": "plandalf/statamic-plandalf",
+    "description": "Plandalf Checkouts and Deadline timers for Statamic.",
+    "license": "MIT",
+    "require": {"php": "^8.2", "statamic/cms": "^5.0 || ^6.0"},
+    "autoload": {"psr-4": {"Plandalf\\Statamic\\": "src/"}},
+    "extra": {
+        "statamic": {"name": "Plandalf", "slug": "plandalf"},
+        "laravel": {"providers": ["Plandalf\\Statamic\\ServiceProvider"]}
+    },
+    "scripts": {"test": "@php tests/run.php"}
+}

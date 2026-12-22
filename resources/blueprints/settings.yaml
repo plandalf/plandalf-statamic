@@ -1,0 +1,27 @@
+tabs:
+  main:
+    sections:
+      - display: Plandalf
+        fields:
+          - handle: host
+            field:
+              type: text
+              display: Plandalf host
+              instructions: "Use a hostname only. Deadline timers need your shop's own Plandalf host."
+              default: admin.plandalf.dev
+              validate:
+                - required
+                - 'max:253'
+                - 'regex:/\A(?:[a-z0-9](?:[a-z0-9-]{0,61}[a-z0-9])?\.)+plandalf\.dev\z/i'
+          - handle: mode
+            field:
+              type: select
+              display: Default mode
+              default: live
+              options: { live: Live, test: Test }
+              validate: [required, 'in:live,test']
+          - handle: sitewide
+            field:
+              type: toggle
+              display: Load on every page
+              default: false
